@@ -7,5 +7,5 @@ Place your application screenshots here. They are referenced in the README.md.
 - `new_order.png`
 - `invoice.png`
 - `records.png`
-- `history.png`
+- `edit_invoice.png`
 - `products.png`

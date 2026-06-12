@@ -14,7 +14,7 @@ A professional, feature-rich **Desktop Application** built with **Python & PyQt5
 
 | Customer Records | Customer History | Manage Products |
 |:----------------:|:----------------:|:---------------:|
-| ![Records](screenshots/records.png) | ![History](screenshots/history.png) | ![Products](screenshots/products.png) |
+| ![Records](screenshots/records.png) | ![History](screenshots/edit_invoice.png) | ![Products](screenshots/products.png) |
 
 ---
 
@@ -145,7 +145,7 @@ Before cloning, make sure you have the following installed:
 ### Step 2 — Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
+git clone https://github.com/MiliKava/InvoicePro.git
 cd "Desktop APP"
 ```
 
