@@ -1,10 +1,12 @@
 import os
 import sys
 from datetime import datetime, timedelta
+# pyrefly: ignore [missing-import]
 from PyQt5.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QDateEdit, QCheckBox,
     QPushButton, QMessageBox, QFrame
 )
+# pyrefly: ignore [missing-import]
 from PyQt5.QtCore import Qt, QDate, pyqtSignal
 
 
@@ -19,7 +21,7 @@ class BackupWindow(QWidget):
         self.is_reset_backup = is_reset_backup
 
         self.setWindowTitle("Data Backup")
-        self.setGeometry(400, 200, 620, 540)
+        self.setGeometry(600, 200, 620, 540)
         self.setMinimumSize(580, 500)
         self.setObjectName("BackupWindow")
         self.setStyleSheet("""
@@ -91,12 +93,10 @@ class BackupWindow(QWidget):
         date_row.setSpacing(16)
 
         from_container = self.create_date_field("From Date")
-        from_container.setMinimumHeight(40)
         self.from_date = from_container.findChild(QDateEdit)
         date_row.addWidget(from_container)
 
         to_container = self.create_date_field("To Date")
-        to_container.setMinimumHeight(40)
         self.to_date = to_container.findChild(QDateEdit)
         date_row.addWidget(to_container)
 
@@ -107,18 +107,21 @@ class BackupWindow(QWidget):
 
         card_layout.addLayout(date_row)
 
+        card_layout.addSpacing(150)
+
+        self.backup_customers = QCheckBox("  Customer Data")
         # ── Backup options ───────────────────────────────────────────────
-        options_label = QLabel("Backup Options")
-        options_label.setStyleSheet("""
-            QLabel {
-                color: #0d9488;
-                font-size: 13px;
-                font-weight: 700;
-                letter-spacing: 0.8px;
-                background: none;
-            }
-        """)
-        card_layout.addWidget(options_label)
+        # options_label = QLabel("Backup Options")
+        # options_label.setStyleSheet("""
+        #     QLabel {
+        #         color: #0d9488;
+        #         font-size: 13px;
+        #         font-weight: 700;
+        #         letter-spacing: 0.8px;
+        #         background: none;
+        #     }
+        # """)
+        # card_layout.addWidget(options_label)
 
         checkbox_style = """
             QCheckBox {
@@ -197,6 +200,7 @@ class BackupWindow(QWidget):
     def create_date_field(self, label_text):
         container = QWidget()
         container.setStyleSheet("background: transparent;")
+        container.setMinimumHeight(75)
         col = QVBoxLayout(container)
         col.setContentsMargins(0, 0, 0, 0)
         col.setSpacing(6)
