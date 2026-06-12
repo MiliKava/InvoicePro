@@ -72,6 +72,14 @@ A professional, feature-rich **Desktop Application** built with **Python & PyQt5
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt5" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white" alt="Jinja2" />
+</div>
+<br/>
+
 | Layer | Technology |
 |-------|------------|
 | **Language** | Python 3.9+ |
@@ -86,7 +94,7 @@ A professional, feature-rich **Desktop Application** built with **Python & PyQt5
 
 ## 🏗️ Project Architecture
 
-```
+```text
 Desktop APP/
 ├── main.py                         # Application entry point
 ├── requirements.txt
@@ -95,7 +103,7 @@ Desktop APP/
 ├── templates/                      # Invoice HTML templates & settings
 │   ├── invoice_settings.json       # Company name, bank details, GSTIN
 │   ├── invoice_template.html       # Primary invoice template
-│   └── invoice_template_1.html # Alternate invoice template
+│   └── invoice_template_1.html     # Alternate invoice template
 │
 ├── assets/                         # App icons and images
 │   ├── images/
@@ -205,7 +213,7 @@ Edit company name, bank details, GSTIN, and terms & conditions from within the a
 
 ## 🔐 Default Admin PIN
 
-```
+```text
 admin123
 ```
 
@@ -213,6 +221,13 @@ admin123
 
 ---
 
-## 📄 License
+## ⚠️ Important Notice
 
-This project is open source. Feel free to use and modify for your own purposes.
+This project is **not for public use** and cannot be used by anyone. It is specifically developed for a client (**XYZ**) for now.
+
+---
+
+## 👨‍💻 Authors
+
+- **Nigam Vaghani**
+- **Milii Kava**
