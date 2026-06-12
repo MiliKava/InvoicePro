@@ -6,13 +6,11 @@ A professional, feature-rich **Desktop Application** built with **Python & PyQt5
 
 ## 📸 Screenshots
 
-> *Add your screenshots here after setup*
-
 | Dashboard | New Order | Invoice PDF |
 |:---------:|:---------:|:-----------:|
 | ![Dashboard](screenshots/dashboard.png) | ![New Order](screenshots/new_order.png) | ![Invoice](screenshots/invoice.png) |
 
-| Customer Records | Customer History | Manage Products |
+| Customer Records | Edit Invoice | Manage Products |
 |:----------------:|:----------------:|:---------------:|
 | ![Records](screenshots/records.png) | ![History](screenshots/edit_invoice.png) | ![Products](screenshots/products.png) |
 
@@ -97,7 +95,7 @@ Desktop APP/
 ├── templates/                      # Invoice HTML templates & settings
 │   ├── invoice_settings.json       # Company name, bank details, GSTIN
 │   ├── invoice_template.html       # Primary invoice template
-│   └── invoice_template_nigam.html # Alternate invoice template
+│   └── invoice_template_1.html # Alternate invoice template
 │
 ├── assets/                         # App icons and images
 │   ├── images/
