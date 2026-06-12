@@ -1,0 +1,6 @@
+PyQt5>=5.15.0
+pymongo>=4.0.0
+weasyprint>=60.0
+Jinja2>=3.0.0
+matplotlib>=3.5.0
+num2words>=0.5.12
