@@ -1,6 +1,7 @@
 import re
 
 try:
+    # pyrefly: ignore [missing-import]
     from num2words import num2words
     NUM2WORDS_AVAILABLE = True
 except ImportError:
